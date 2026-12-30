@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happiest Birthday, Tusii! 🎀💗</title>
+  <style>
+    :root {
+      --bg1: #1c0c19;
+      --bg2: #3b1734;
+      --card: rgba(255, 255, 255, 0.08);
+      --border: rgba(255, 214, 236, 0.2);
+      --text: #fff7fb;
+      --muted: #f7cde3;
+      --accent: #ff4d8d;
+      --accent2: #ff9ec4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, var(--bg2), var(--bg1) 72%);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 460px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+      border-radius: 28px;
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 77, 141, 0.2);
+      border: 1px solid rgba(255, 158, 196, 0.35);
+      color: var(--accent2);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 12px 0 6px;
+      font-size: 27px;
+      line-height: 1.2;
+    }
+    .subtitle {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .hero-wrap {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #120812;
+      aspect-ratio: 4 / 5;
+    }
+    .hero-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .nav-btn {
+      flex: 1;
+      padding: 10px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .thumbs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .thumbs img {
+      width: 100%;
+      height: 84px;
+      object-fit: cover;
+      border-radius: 12px;
+      opacity: 0.55;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .thumbs img.active {
+      opacity: 1;
+      border-color: var(--accent2);
+    }
+    .letter {
+      margin-top: 18px;
+      padding: 18px;
+      border-radius: 20px;
+      background: rgba(0, 0, 0, 0.24);
+      border: 1px solid var(--border);
+      white-space: pre-line;
+      line-height: 1.72;
+      font-size: 15px;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">FOR TUSII 🎀</span>
+    <h1>Happiest Birthday, Tusii! 💗</h1>
+    <p class="subtitle">Merabaksur ❤️ — memories &amp; a little letter</p>
+
+    <div class="hero-wrap">
+      <img id="heroImg" src="" alt="Tusii memory photo" />
+    </div>
+
+    <div class="controls">
+      <button class="nav-btn" id="prevBtn" type="button">← Prev</button>
+      <span id="counter" style="font-size:13px;color:var(--muted);">1 / 2</span>
+      <button class="nav-btn" id="nextBtn" type="button">Next →</button>
+    </div>
+
+    <div class="thumbs" id="thumbs"></div>
+
+    <section class="letter" id="message"></section>
+  </main>
+
+  <script>
+    const PHOTOS = [
+      "IMG-20261230-WA0003.jpg",
+      "IMG-20261231-WA0001.jpg"
+    ];
+
+    const BIRTHDAY_MESSAGE = `Happiest Birthday, tusii! 🎀💗
+
+Ajeeb lagta hai mujhe soch ke ki ek chhoti si baat jo august mein shuru hui thi woh aaj meri life ka sabse zaroori hissa ban gayi hai. Hum roj pta nhi kitne gante baate krte aur sabse random aur bekar cheezon par aise discuss karte hain jaise duniya ka sabse bada topic ho. 😭❤️ Sach bolun toh samajh nahi aata ye sab kuch aata kahan se kyuki mera dimag tho khali ho jata hai tab aap pass main ho aur upper se aapka ek dialogue maruu maruu samjh hi nhi ata ki aap ka haath puch jayega aur upper se aapke itne saare nick names padu cookie kuku hey bhagwan aap late kha se ho aur mere liye Har chhoti si silly baat ab ek memory ban chuki hai aapko pta bhi nhi hai ki aap mere liye kitni special ho ❤️
+
+Meri lambi baatein sunne mere dhukh boring baate ptaa nhi kiya kiya bla bla aur mujhe samjhna mera dhyaan rakhna aur mujhe datna bhi 😭 ye sab itna acha lgta hau mujhe ye baat sun ke aur mat datna ab aur insab ke liye dil se thank you aur main jada express nhi kar pta per thank you i am glad that i have you in my life tusiii ❤️ aur i will pray for you ki aapko apka 30 lpa aur use bhi jada aapka package lagye aur use aap mujhe ps5 dialo thank you tusii lovee you so much ❤️🤌
+
+Happiest Birthday, tusii (merabaksur❤️) 🧸💌`;
+
+    document.getElementById("message").textContent = BIRTHDAY_MESSAGE;
+
+    const heroImg = document.getElementById("heroImg");
+    const counter = document.getElementById("counter");
+    const thumbs = document.getElementById("thumbs");
+    let current = 0;
+
+    function render(index) {
+      current = (index + PHOTOS.length) % PHOTOS.length;
+      heroImg.src = PHOTOS[current];
+      counter.textContent = `${current + 1} / ${PHOTOS.length}`;
+      [...thumbs.children].forEach((img, i) => {
+        img.classList.toggle("active", i === current);
+      });
+    }
+
+    PHOTOS.forEach((src, i) => {
+      const thumb = document.createElement("img");
+      thumb.src = src;
+      thumb.alt = `Photo ${i + 1}`;
+      thumb.addEventListener("click", () => render(i));
+      thumbs.appendChild(thumb);
+    });
+
+    document.getElementById("prevBtn").addEventListener("click", () => render(current - 1));
+    document.getElementById("nextBtn").addEventListener("click", () => render(current + 1));
+
+    render(0);
+  </script>
+</body>
+</html>
